@@ -1,0 +1,68 @@
+{
+    "home": "Home",
+    "about": "About",
+    "service": "Service",
+    "blog": "Blog",
+    "contact": "Contact",
+    "hero_title": "INTERNATIONAL",
+    "hero_title_2": "TRANSPORT",
+    "hero_text": "Quality is our top priority.",
+
+    "about_title": "About Us",
+    "about_text": "Our transport company started its activity in 2018. Currently, we are a compact and serious company, dedicated to providing high-quality transport services to our customers.",
+    "a_info_1": "Our young and dynamic team has great development potential.",
+    "a_info_2": "Fast and secure international transport in Europe.",
+    "a_info_3": "Urgent delivery services with reduced delivery times.",
+    "a_info_4": "Direct and efficient transport for punctual needs.",
+    "a_info_5": "We implement sustainable practices in all our operations.",
+    "a_info_6": "We have built a trusted reputation in the market.",
+    "learn_more": "Learn More",
+
+    "view_services": "View Services",
+    "all_services": "All Services",
+    "trusted_services": "Trusted Services",
+
+    "progress_text_transportations": "Monthly transports",
+    "progress_text_states": "Countries",
+    "progress_text_years": "Years of experience",
+    "progress_text_employees": "Employees",
+
+    "partners_title": "Partners",
+    "partners_text": "Our partners are the best in their field. We take pride in our collaboration and are confident that together we can achieve great things.",
+
+    "services_title": "Services",
+    "services_text": "You think about what, we think about how",
+    "services_description": "We offer international freight transport services, covering all of Europe. We specialize in the transport of general goods.",
+    "transeuro_connect": "TransEuro Connect",
+    "transeuro_connect_text": "International freight transport between Germany and Europe, ensuring fast and efficient connections.",
+    "transexpress_connect": "TransExpress Connect",
+    "transexpress_connect_text": "Rapid transport services for urgent deliveries, guaranteeing promptness and reliability.",
+    "transdirect_connect": "TransDirect Connect",
+    "transdirect_connect_text": "Direct transport between points A and B, offering fast and direct solutions for logistics needs.",
+    "select_option": "Select option",
+
+    "contact_title": "Contact",
+    "contact_us": "Contact Us",
+    "contact_us_description": "You can contact us by email, phone or WhatsApp.",
+    "email": "Email",
+    "phone": "Phone",
+    "whatsapp": "WhatsApp",
+
+    "form_title": "Send us a message",
+    "name": "Name",
+    "message": "Message",
+    "send": "Send",
+
+    "community": "Community",
+    "privacy_policy": "Privacy Policy",
+    "temrs_and_conditions": "Terms and Conditions",
+    "description_footer": "Quality is essential to us. We provide top products and services, exceeding expectations through innovation and detail. Excellence is our foundation.",
+
+    "name_surname": "Name and Surname",
+    "number": "Phone Number",
+    "pickup_address": "Pickup Address",
+    "delivery_address": "Delivery Address",
+    "request_an_offer": "Request an Offer",
+
+    "paul": "Paul"
+  }

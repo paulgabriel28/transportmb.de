@@ -1,0 +1,69 @@
+{
+    "home": "Acasă",
+    "about": "Despre noi",
+    "service": "Servicii",
+    "blog": "Blog",
+    "contact": "Contact",
+    "hero_title": "TRANSPORT",
+    "hero_title_2": "INTERNATIONAL",
+    "hero_text": "Calitatea stă pentru noi pe primul loc.",
+
+    "about_title": "Despre Noi",
+    "about_text": "Firma noastră de transport a început activitatea în 2018. În prezent, suntem o firmă compactă și serioasă, dedicată să oferim servicii de transport de înaltă calitate clienților noștri.",
+    "a_info_1": "Echipa noastră tânără și dinamică are un mare potențial de dezvoltare.",
+    "a_info_2": "Transport internațional rapid și sigur în Europa.",    
+    "a_info_3": "Servicii de livrare urgentă cu timpi de livrare reduși.",
+    "a_info_4": "Transport direct și eficient pentru nevoi punctuale.",
+    "a_info_5": "Implementăm practici sustenabile în toate operațiunile noastre.",
+    "a_info_6": "Am construit o reputație de încredere pe piață.",
+    "learn_more": "Află mai multe",
+
+    "view_services": "Vezi Serviciile",
+    "all_services": "Toate Serviciile",
+    "trusted_services": "Servicii de încredere",
+
+    "progress_text_transportations": "Transporturi lunare",
+    "progress_text_states": "Țări",
+    "progress_text_years": "Ani de experiență",
+    "progress_text_employees": "Angajați",
+
+    "partners_title": "Parteneri",
+    "partners_text": "Partenerii noștri sunt cei mai buni din domeniul lor. Ne mândrim cu colaborarea noastră și suntem siguri că împreună putem face lucruri mari.",
+
+    "services_title": "Servicii",
+    "services_text": "Tu gândește ce, noi gândim cum",
+    "services_description": "Oferim servicii de transport internațional de marfă, cu acoperire în toată Europa. Suntem specializați în transportul de mărfuri generale.",
+    "transeuro_connect": "TransEuro Connect",
+    "transeuro_connect_text": "Transport internațional de marfă între Germania și Europa, asigurând conexiuni rapide și eficiente.",
+    "transexpress_connect": "TransExpress Connect",
+    "transexpress_connect_text": "Servicii de transport rapid pentru livrări urgente, garantând promptitudine și fiabilitate.",
+    "transdirect_connect": "TransDirect Connect",
+    "transdirect_connect_text": "Transport direct între punctele A și B, oferind soluții rapide și directe pentru nevoile de logistică.",
+    "select_option": "Selectează opțiunea",
+
+    "contact_title": "Contact",
+    "contact_us": "Contactează-ne",
+    "contact_us_description": "Ne poți contacta prin email, telefon sau WhatsApp.",
+    "email": "Email",
+    "phone": "Telefon",
+    "whatsapp": "WhatsApp",
+
+    "form_title": "Trimite-ne un mesaj",
+    "name": "Nume",
+    "message": "Mesaj",
+    "send": "Trimite",
+
+    "community": "Comunitate",
+    "privacy_policy": "Politica de Confidențialitate",
+    "temrs_and_conditions": "Termeni și Condiții",
+    "description_footer": "Calitatea este esențială pentru noi. Oferim produse și servicii de top, depășind așteptările prin inovație și detalii. Excelența este fundamentul nostru.",
+    
+    
+    "request_an_offer": "Solicitați o ofertă",
+    "name_surname": "Nume și Prenume",
+    "number": "Număr de telefon",
+    "pickup_address": "Adresa de ridicare",
+    "delivery_address": "Adresa de livrare",
+
+    "paul": "Paul"
+  }

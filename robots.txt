@@ -1,0 +1,13 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /cgi-bin/
+Disallow: /tmp/
+Disallow: /private/
+Allow: /public/
+
+# Allow indexing of all content
+User-agent: *
+Allow: /
+
+# Specify the location of the sitemap
+Sitemap: http://www.mbtransport.com/sitemap.xml
