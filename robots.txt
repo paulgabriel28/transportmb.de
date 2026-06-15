@@ -10,4 +10,4 @@ User-agent: *
 Allow: /
 
 # Specify the location of the sitemap
-Sitemap: http://www.mbtransport.com/sitemap.xml
+Sitemap: http://transportmb.de/sitemap.xml
